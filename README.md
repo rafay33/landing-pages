@@ -8,6 +8,10 @@ Built with Next.js, Tailwind CSS and fully customized shadcn/ui. Free to use, MI
 Shadcn Pages Free is the open-source side of **Shadcn Pages**: every template is a complete Next.js project you can
 clone, run and make your own.
 
+## Demo note
+> The demo data is in-browser only: nothing is saved and nothing leaves the page, and it resets on reload.
+
+
 ## Projects
 
 | Preview | Project | Concept |
